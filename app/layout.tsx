@@ -60,8 +60,16 @@ export const metadata: Metadata = {
       "Professional HVAC installation, repair and maintenance throughout Westchester County, NY.",
   },
 
+  // ALL PRO COMPANY LOGO AS BROWSER ICON
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      {
+        url: "/newlogo.png",
+        type: "image/png",
+      },
+    ],
+    shortcut: "/newlogo.png",
+    apple: "/newlogo.png",
   },
 };
 
@@ -82,10 +90,13 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-black text-white">
+        {/* COMPANY HEADER AND NAVIGATION */}
         <Header />
 
+        {/* WEATHER AND TIME */}
         <WeatherTime />
 
+        {/* WEBSITE CONTENT */}
         {children}
 
         {/* ALL PRO AI - ADVANCED CHAT ASSISTANT */}
