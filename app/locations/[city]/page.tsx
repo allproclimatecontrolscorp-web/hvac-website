@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLocation, locations } from "../data";
 import { localGuides } from "../local-guides";
+import { projects } from "../../projects/data";
 
 const baseUrl =
   "https://www.allproclimatecontrolscorporation.com";
@@ -86,6 +87,8 @@ export default async function LocationPage({
   const location = getLocation(city);
 
   if (!location) notFound();
+
+  const localProjects = projects.filter((project) => project.location?.slug === location.slug);
 
   const nearby = locations
     .filter(
@@ -235,6 +238,24 @@ export default async function LocationPage({
           </div>
         </div>
       </section>
+
+      {localProjects.length > 0 && (
+        <section className="border-t border-white/10 px-5 py-16">
+          <div className="mx-auto max-w-7xl">
+            <h2 className="text-3xl font-black">HVAC Project Case Studies in {location.name}</h2>
+            <div className="mt-7 grid gap-5 md:grid-cols-2">
+              {localProjects.map((project) => (
+                <Link key={project.slug} href={`/projects/${project.slug}`} className="rounded-2xl border border-white/10 bg-zinc-950 p-6 hover:border-red-500">
+                  <h3 className="text-xl font-bold">{project.title}</h3>
+                  <p className="mt-3 leading-7 text-gray-400">{project.description}</p>
+                  <span className="mt-4 inline-block font-bold text-red-400">Read case study →</span>
+                </Link>
+              ))}
+            </div>
+            <Link href="/projects" className="mt-6 inline-block font-bold text-red-400">View all projects →</Link>
+          </div>
+        </section>
+      )}
 
       <section className="bg-zinc-950 py-20">
         <div className="mx-auto max-w-7xl px-5">

@@ -119,7 +119,7 @@ export default function Header() {
 
           {/* PROJECTS */}
           <Link
-            href="/#projects"
+            href="/projects"
             className="transition hover:text-red-500"
           >
             Projects
@@ -216,7 +216,7 @@ export default function Header() {
 
             {/* PROJECTS */}
             <Link
-              href="/#projects"
+              href="/projects"
               onClick={() => setMobileOpen(false)}
               className="rounded-xl px-4 py-3 font-bold transition hover:bg-white/5"
             >

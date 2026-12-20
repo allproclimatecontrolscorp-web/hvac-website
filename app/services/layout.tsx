@@ -8,6 +8,7 @@ export default function ServicesLayout({ children }: { children: ReactNode }) {
     <div className="mt-6 flex flex-wrap justify-center gap-5">
       <Link href="/locations" className="font-bold text-red-400">All service areas →</Link>
       <Link href="/services" className="font-bold text-red-400">All HVAC services →</Link>
+      <Link href="/projects" className="font-bold text-red-400">HVAC project case studies →</Link>
       <Link href="/estimate" className="font-bold text-red-400">Request service →</Link>
     </div>
   </section></>;

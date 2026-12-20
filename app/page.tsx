@@ -556,13 +556,9 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mt-10 text-center">
-            <Link
-              href="/estimate"
-              className={buttonPrimary}
-            >
-              Discuss Your HVAC Project
-            </Link>
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
+            <Link href="/projects" className={buttonPrimary}>Explore HVAC Case Studies</Link>
+            <Link href="/estimate" className="rounded-xl border border-white/20 px-7 py-4 font-bold hover:bg-white/10">Discuss Your HVAC Project</Link>
           </div>
 
         </div>
