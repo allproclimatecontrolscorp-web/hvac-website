@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLocation, locations } from "../data";
+import { localGuides } from "../local-guides";
 
 const baseUrl =
   "https://www.allproclimatecontrolscorporation.com";
@@ -19,9 +20,14 @@ const services = [
     description: "AC repairs, replacements, and maintenance.",
   },
   {
-    name: "Heating & Boilers",
+    name: "Heating Systems",
     href: "/services/heating",
-    description: "Steam boilers, hydronic boilers, and furnaces.",
+    description: "Furnaces and heating system service.",
+  },
+  {
+    name: "Boiler Repair & Replacement",
+    href: "/services/boilers",
+    description: "Steam and hot-water boiler service.",
   },
   {
     name: "Heat Pumps",
@@ -92,9 +98,8 @@ export default async function LocationPage({
   return (
     <main className="min-h-screen bg-black pt-28 text-white">
       <section className="mx-auto max-w-7xl px-5 py-20">
-        <p className="font-bold uppercase tracking-widest text-red-500">
-          All Pro Climate Controls | Service Areas
-        </p>
+        <nav aria-label="Breadcrumb" className="text-sm text-gray-400"><Link href="/" className="hover:text-white">Home</Link> / <Link href="/locations" className="hover:text-white">Service Areas</Link> / {location.name}, {location.state}</nav>
+        <p className="mt-4 font-bold uppercase tracking-widest text-red-500">All Pro Climate Controls | Service Areas</p>
 
         <h1 className="mt-6 text-4xl font-black md:text-6xl">
           HVAC Repair & Installation in{" "}
@@ -173,6 +178,10 @@ export default async function LocationPage({
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <h2 className="text-3xl font-black">
+              Planning HVAC Service in {location.name}
+            </h2>
+            <p className="mt-5 leading-8 text-gray-300">{localGuides[location.slug]}</p>
+            <h2 className="mt-10 text-2xl font-black">
               Heating & Cooling Solutions
             </h2>
 
@@ -230,7 +239,7 @@ export default async function LocationPage({
       <section className="bg-zinc-950 py-20">
         <div className="mx-auto max-w-7xl px-5">
           <h2 className="text-3xl font-black">
-            Other Areas We Serve
+            Other Areas We Serve in {location.region}
           </h2>
 
           <div className="mt-8 flex flex-wrap gap-3">

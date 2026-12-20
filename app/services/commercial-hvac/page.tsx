@@ -1,9 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata = {
-  title: "Commercial HVAC Services | All Pro Climate Controls",
-  description:
-    "Professional commercial HVAC repair, replacement, installation and maintenance in Westchester County, NY.",
+export const metadata: Metadata = {
+  title: "Commercial HVAC Repair & Installation in Westchester, NY",
+  description: "Light-commercial HVAC diagnostics, equipment replacement and maintenance in Westchester County, NY and surrounding service areas. Call (914) 479-4884.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/services/commercial-hvac" },
+  openGraph: { title: "Commercial HVAC Repair & Installation in Westchester, NY | All Pro Climate Controls", description: "Light-commercial HVAC diagnostics, equipment replacement and maintenance in Westchester County, NY and surrounding service areas. Call (914) 479-4884.", url: "https://www.allproclimatecontrolscorporation.com/services/commercial-hvac", type: "website" },
 };
 
 export default function CommercialHVACPage() {

@@ -1,10 +1,12 @@
+import type { Metadata } from "next";
 
 import Link from "next/link";
 
-export const metadata = {
-  title: "24/7 Emergency HVAC Repair | All Pro Climate Controls",
-  description:
-    "Emergency heating and air conditioning repair available 24 hours a day, 7 days a week. Serving Westchester County NY and Greenwich CT. Call (914) 479-4884.",
+export const metadata: Metadata = {
+  title: "Emergency HVAC Repair in Westchester, NY",
+  description: "Urgent heating, boiler, air conditioning and heat pump troubleshooting. Call to check availability in Westchester County, NY and surrounding service areas. Call (914) 479-4884.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/services/emergency" },
+  openGraph: { title: "Emergency HVAC Repair in Westchester, NY | All Pro Climate Controls", description: "Urgent heating, boiler, air conditioning and heat pump troubleshooting. Call to check availability in Westchester County, NY and surrounding service areas. Call (914) 479-4884.", url: "https://www.allproclimatecontrolscorporation.com/services/emergency", type: "website" },
 };
 
 const phone = "9144794884";

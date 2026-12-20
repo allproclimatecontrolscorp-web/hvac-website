@@ -52,10 +52,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.allproclimatecontrolscorporation.com",
     siteName: "All Pro Climate Controls",
-    title:
-      "All Pro Climate Controls | Heating • Cooling • Refrigeration",
     description:
       "Professional HVAC installation, repair and maintenance throughout Westchester County, NY.",
   },

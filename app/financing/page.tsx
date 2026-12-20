@@ -4,9 +4,11 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "HVAC Financing Coming Soon | All Pro Climate Controls",
-  description:
-    "Explore upcoming HVAC financing options from All Pro Climate Controls Corporation. Serving Westchester County, NY and surrounding communities.",
+  robots: { index: false, follow: true },
+  title: "HVAC Financing \u2014 Coming Soon",
+  description: "Information about future financing options for HVAC projects. Financing is not currently available.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/financing" },
+  openGraph: { title: "HVAC Financing \u2014 Coming Soon | All Pro Climate Controls", description: "Information about future financing options for HVAC projects. Financing is not currently available.", url: "https://www.allproclimatecontrolscorporation.com/financing", type: "website" },
 };
 
 const services = [

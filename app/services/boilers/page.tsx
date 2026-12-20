@@ -1,9 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata = {
-  title: "Boiler & Hydronic Heating Services | All Pro Climate Controls",
-  description:
-    "Professional boiler repair, replacement, installation and hydronic heating services in Westchester County, NY.",
+export const metadata: Metadata = {
+  title: "Boiler Repair & Replacement in Westchester, NY",
+  description: "Steam and hot-water boiler repair, replacement, hydronic heating controls and maintenance in Westchester County, NY and surrounding service areas. Call (914) 479-4884.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/services/boilers" },
+  openGraph: { title: "Boiler Repair & Replacement in Westchester, NY | All Pro Climate Controls", description: "Steam and hot-water boiler repair, replacement, hydronic heating controls and maintenance in Westchester County, NY and surrounding service areas. Call (914) 479-4884.", url: "https://www.allproclimatecontrolscorporation.com/services/boilers", type: "website" },
 };
 
 export default function BoilersPage() {

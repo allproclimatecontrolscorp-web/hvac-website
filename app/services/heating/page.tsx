@@ -1,8 +1,10 @@
+import type { Metadata } from "next";
 
-export const metadata = {
-  title: "Heating Services | All Pro Climate Controls Corporation",
-  description:
-    "Professional boiler, furnace, steam, hydronic and heat pump installation, repair and maintenance in Westchester County NY and Greenwich CT.",
+export const metadata: Metadata = {
+  title: "Heating System Repair & Installation in Westchester, NY",
+  description: "Boiler, furnace, steam, hydronic and heat pump service in Westchester County, NY and surrounding service areas. Call (914) 479-4884.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/services/heating" },
+  openGraph: { title: "Heating System Repair & Installation in Westchester, NY | All Pro Climate Controls", description: "Boiler, furnace, steam, hydronic and heat pump service in Westchester County, NY and surrounding service areas. Call (914) 479-4884.", url: "https://www.allproclimatecontrolscorporation.com/services/heating", type: "website" },
 };
 
 const services = [

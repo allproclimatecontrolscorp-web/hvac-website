@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import type { Metadata } from "next";
 
@@ -8,7 +7,7 @@ export const metadata: Metadata = {
   description:
     "Need HVAC repair or a new heating and cooling system? All Pro Climate Controls provides boiler repair, AC installation, heat pumps and mini splits throughout Westchester County, NY and Greenwich, CT. Call (914) 479-4884.",
   alternates: {
-    canonical: "https://www.allproclimatecontrolscorporation.com",
+    canonical: "https://www.allproclimatecontrolscorporation.com/",
   },
   openGraph: {
     title:
@@ -91,15 +90,19 @@ const projectImages = [
 ];
 
 const serviceAreas = [
-  "Port Chester",
-  "Rye",
-  "Scarsdale",
-  "White Plains",
-  "Harrison",
-  "Larchmont",
-  "Armonk",
-  "Yonkers",
-  "Greenwich, CT",
+  { name: "Port Chester, NY", slug: "port-chester-ny" },
+  { name: "Rye, NY", slug: "rye-ny" },
+  { name: "Scarsdale, NY", slug: "scarsdale-ny" },
+  { name: "White Plains, NY", slug: "white-plains-ny" },
+  { name: "Harrison, NY", slug: "harrison-ny" },
+  { name: "Larchmont, NY", slug: "larchmont-ny" },
+  { name: "Armonk, NY", slug: "armonk-ny" },
+  { name: "Yonkers, NY", slug: "yonkers-ny" },
+  { name: "New Rochelle, NY", slug: "new-rochelle-ny" },
+  { name: "Greenwich, CT", slug: "greenwich-ct" },
+  { name: "Stamford, CT", slug: "stamford-ct" },
+  { name: "Darien, CT", slug: "darien-ct" },
+  { name: "New Canaan, CT", slug: "new-canaan-ct" },
 ];
 
 const buttonPrimary =
@@ -108,10 +111,38 @@ const buttonPrimary =
 const buttonSecondary =
   "inline-flex items-center justify-center rounded-xl border border-white/25 bg-white/10 px-8 py-4 text-center text-base font-black text-white backdrop-blur transition hover:bg-white hover:text-black";
 
+const businessSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.allproclimatecontrolscorporation.com/#business",
+  "name": "All Pro Climate Controls Corporation",
+  "url": "https://www.allproclimatecontrolscorporation.com/",
+  "logo": "https://www.allproclimatecontrolscorporation.com/newlogo.png",
+  "telephone": "+1-914-479-4884",
+  "email": "allproclimatecontrolscorp@gmail.com",
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Westchester County, New York"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Fairfield County, Connecticut"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Bronx, New York"
+    }
+  ]
+};
+
 export default function Home() {
   return (
     <main className="overflow-x-hidden bg-[#090909] text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema).replace(/</g, "\\u003c") }} />
+
       {/* HERO */}
+
       <section className="relative isolate min-h-[90vh] overflow-hidden">
         <div
           className="absolute inset-0 -z-20 bg-cover bg-center"
@@ -126,6 +157,7 @@ export default function Home() {
 
         <div className="mx-auto flex min-h-[90vh] max-w-7xl items-center px-5 pb-20 pt-40 sm:px-8 lg:pt-48">
           <div className="max-w-5xl">
+
             <p className="inline-flex rounded-full border border-red-500/40 bg-red-950/60 px-4 py-2 text-xs font-black uppercase tracking-[2px] text-red-300 sm:text-sm">
               Westchester County, NY • Heating & Cooling
             </p>
@@ -176,6 +208,7 @@ export default function Home() {
             </p>
 
             <div className="mt-12 grid gap-3 sm:grid-cols-3">
+
               <div className="rounded-2xl border border-yellow-500/20 bg-black/70 p-5 backdrop-blur">
                 <p className="text-xl tracking-wider text-yellow-400">
                   ★★★★★
@@ -207,14 +240,17 @@ export default function Home() {
                   Detail-focused workmanship
                 </p>
               </div>
+
             </div>
           </div>
         </div>
       </section>
 
       {/* URGENT REPAIR CONVERSION */}
+
       <section className="border-y border-red-900/40 bg-red-950/30 px-5 py-10 sm:px-8">
         <div className="mx-auto flex max-w-7xl flex-col gap-7 lg:flex-row lg:items-center lg:justify-between">
+
           <div>
             <p className="text-xs font-black uppercase tracking-[3px] text-red-400">
               NEED SERVICE?
@@ -243,8 +279,10 @@ export default function Home() {
       </section>
 
       {/* INSTALLATION SALES SECTION */}
+
       <section className="px-5 py-24 sm:px-8 lg:py-32">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
+
           <div>
             <p className="text-sm font-black uppercase tracking-[3px] text-red-500">
               SYSTEM REPLACEMENT & INSTALLATION
@@ -306,24 +344,29 @@ export default function Home() {
             />
 
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/75 to-transparent p-7 pt-28">
+
               <p className="text-xs font-black uppercase tracking-[3px] text-red-400">
                 BUILT AROUND YOUR HOME
               </p>
+
               <p className="mt-2 text-2xl font-black">
                 Thoughtful System Design.
                 Professional Workmanship.
               </p>
+
             </div>
           </div>
         </div>
       </section>
 
       {/* SERVICES */}
+
       <section
         id="services"
         className="scroll-mt-36 bg-zinc-950 px-5 py-24 sm:px-8 lg:py-32"
       >
         <div className="mx-auto max-w-7xl">
+
           <p className="text-sm font-black uppercase tracking-[3px] text-red-500">
             WHAT CAN WE HELP YOU WITH?
           </p>
@@ -358,6 +401,7 @@ export default function Home() {
                 </div>
 
                 <div className="p-7">
+
                   <p className="text-xs font-black uppercase tracking-[2px] text-red-500">
                     {service.eyebrow}
                   </p>
@@ -377,16 +421,22 @@ export default function Home() {
                   <p className="mt-7 font-black text-red-400">
                     Explore Service →
                   </p>
+
                 </div>
               </Link>
             ))}
           </div>
+          <Link href="/services" className="mt-8 inline-block font-bold text-red-500 hover:text-red-400">
+            View All HVAC Services →
+          </Link>
         </div>
       </section>
 
       {/* OWNER / TRUST */}
+
       <section className="px-5 py-24 sm:px-8 lg:py-32">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
+
           <div>
             <p className="text-sm font-black uppercase tracking-[3px] text-red-500">
               THE ALL PRO DIFFERENCE
@@ -462,11 +512,13 @@ export default function Home() {
       </section>
 
       {/* REAL WORK */}
+
       <section
         id="projects"
         className="scroll-mt-36 bg-zinc-950 px-5 py-24 sm:px-8 lg:py-32"
       >
         <div className="mx-auto max-w-7xl">
+
           <p className="text-sm font-black uppercase tracking-[3px] text-red-500">
             SEE THE WORK BEHIND OUR NAME
           </p>
@@ -512,15 +564,18 @@ export default function Home() {
               Discuss Your HVAC Project
             </Link>
           </div>
+
         </div>
       </section>
 
       {/* REVIEWS */}
+
       <section
         id="reviews"
         className="scroll-mt-36 border-y border-white/10 px-5 py-24 sm:px-8 lg:py-32"
       >
         <div className="mx-auto max-w-5xl text-center">
+
           <p className="text-sm font-black uppercase tracking-[3px] text-red-500">
             CUSTOMER TRUST
           </p>
@@ -530,6 +585,7 @@ export default function Home() {
           </h2>
 
           <div className="mt-12 rounded-3xl border border-yellow-500/20 bg-zinc-950 px-6 py-12 sm:p-16">
+
             <p className="text-3xl tracking-[5px] text-yellow-400">
               ★★★★★
             </p>
@@ -552,13 +608,16 @@ export default function Home() {
             <p className="mt-5 text-xs text-gray-500">
               Review count provided by the business.
             </p>
+
           </div>
         </div>
       </section>
 
       {/* LOCAL SERVICE AREAS */}
+
       <section className="bg-zinc-950 px-5 py-24 sm:px-8 lg:py-32">
         <div className="mx-auto max-w-7xl">
+
           <p className="text-sm font-black uppercase tracking-[3px] text-red-500">
             YOUR LOCAL HVAC CONTRACTOR
           </p>
@@ -578,14 +637,22 @@ export default function Home() {
 
           <div className="mt-10 flex flex-wrap gap-3">
             {serviceAreas.map((area) => (
-              <span
-                key={area}
-                className="rounded-full border border-white/15 bg-black px-5 py-3 text-sm font-bold"
+              <Link
+                key={area.slug}
+                href={`/locations/${area.slug}`}
+                className="rounded-full border border-white/15 bg-black px-5 py-3 text-sm font-bold transition hover:border-red-500 hover:text-red-400"
               >
-                {area}
-              </span>
+                {area.name}
+              </Link>
             ))}
           </div>
+
+          <Link
+            href="/locations"
+            className="mt-8 inline-block font-bold text-red-500 hover:text-red-400"
+          >
+            View All 50 HVAC Service Areas →
+          </Link>
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <a
@@ -606,8 +673,10 @@ export default function Home() {
       </section>
 
       {/* FINANCING */}
+
       <section className="px-5 py-20 sm:px-8">
         <div className="mx-auto max-w-7xl rounded-3xl border border-white/10 bg-gradient-to-br from-red-950/40 to-zinc-950 p-8 sm:p-12">
+
           <p className="text-xs font-black uppercase tracking-[3px] text-red-500">
             FUTURE PAYMENT OPTIONS
           </p>
@@ -628,12 +697,15 @@ export default function Home() {
           >
             Learn More
           </Link>
+
         </div>
       </section>
 
       {/* FINAL CONVERSION */}
+
       <section className="bg-red-700 px-5 py-20 sm:px-8 lg:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
+
           <div>
             <p className="text-sm font-black uppercase tracking-[3px] text-red-200">
               READY TO GET STARTED?
@@ -652,6 +724,7 @@ export default function Home() {
           </div>
 
           <div className="rounded-3xl bg-black p-7 shadow-2xl sm:p-10">
+
             <h3 className="text-2xl font-black">
               All Pro Climate Controls Corp.
             </h3>
@@ -693,13 +766,16 @@ export default function Home() {
                 Request Estimate
               </Link>
             </div>
+
           </div>
         </div>
       </section>
 
       {/* MOBILE CALL BAR */}
+
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/15 bg-black/95 p-3 shadow-2xl backdrop-blur md:hidden">
         <div className="grid grid-cols-2 gap-2">
+
           <a
             href={`tel:${PHONE}`}
             className="rounded-xl bg-red-600 px-3 py-4 text-center text-sm font-black"
@@ -713,8 +789,10 @@ export default function Home() {
           >
             Get Estimate
           </Link>
+
         </div>
       </div>
+
     </main>
   );
 }

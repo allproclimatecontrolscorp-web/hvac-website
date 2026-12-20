@@ -2,9 +2,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Ductless Mini-Split Installation & Repair | All Pro Climate Controls",
-  description:
-    "Professional ductless mini-split installation, repair, and maintenance in Westchester County, NY and Greenwich, CT. Mitsubishi Hyper-Heat, Fujitsu, and more.",
+  title: "Ductless Mini-Split Installation & Repair in Westchester, NY",
+  description: "Single-zone and multi-zone ductless heat pump installation, repairs and maintenance in Westchester County, NY and surrounding service areas. Call (914) 479-4884.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/services/mini-splits" },
+  openGraph: { title: "Ductless Mini-Split Installation & Repair in Westchester, NY | All Pro Climate Controls", description: "Single-zone and multi-zone ductless heat pump installation, repairs and maintenance in Westchester County, NY and surrounding service areas. Call (914) 479-4884.", url: "https://www.allproclimatecontrolscorporation.com/services/mini-splits", type: "website" },
 };
 
 const benefits = [
@@ -84,7 +85,7 @@ export default function MiniSplitsPage() {
             </a>
 
             <a
-              href="/#contact"
+              href="/estimate"
               className="rounded-xl border border-white/30 px-8 py-4 font-bold text-white transition hover:bg-white hover:text-black"
             >
               Request a Free Estimate

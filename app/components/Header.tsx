@@ -17,6 +17,7 @@ const services = [
   ["Refrigeration", "/services/refrigeration"],
   ["Commercial HVAC", "/services/commercial-hvac"],
   ["Emergency HVAC", "/services/emergency"],
+  ["Water Heaters", "/services/water-heaters"],
 ];
 
 export default function Header() {
@@ -105,6 +106,8 @@ export default function Header() {
               </div>
             )}
           </div>
+
+          <Link href="/locations" className="transition hover:text-red-500">Service Areas</Link>
 
           {/* FINANCING - COMING SOON */}
           <Link
@@ -199,6 +202,8 @@ export default function Header() {
             </div>
 
             <div className="my-3 h-px bg-white/10" />
+
+            <Link href="/locations" onClick={() => setMobileOpen(false)} className="rounded-xl px-4 py-3 font-bold transition hover:bg-white/5">Service Areas</Link>
 
             {/* FINANCING - COMING SOON */}
             <Link

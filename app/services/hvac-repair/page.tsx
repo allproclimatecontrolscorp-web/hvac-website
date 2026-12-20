@@ -1,9 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata = {
-  title: "HVAC Repair | All Pro Climate Controls",
-  description:
-    "Professional HVAC repair and diagnostics for heating and cooling systems throughout Westchester County, NY.",
+export const metadata: Metadata = {
+  title: "HVAC Repair & Diagnostics in Westchester, NY",
+  description: "Heating and cooling troubleshooting, airflow diagnostics and equipment repair in Westchester County, NY and surrounding service areas. Call (914) 479-4884.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/services/hvac-repair" },
+  openGraph: { title: "HVAC Repair & Diagnostics in Westchester, NY | All Pro Climate Controls", description: "Heating and cooling troubleshooting, airflow diagnostics and equipment repair in Westchester County, NY and surrounding service areas. Call (914) 479-4884.", url: "https://www.allproclimatecontrolscorporation.com/services/hvac-repair", type: "website" },
 };
 
 const repairIssues = [

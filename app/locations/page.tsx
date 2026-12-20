@@ -4,13 +4,10 @@ import Link from "next/link";
 import { locations } from "./data";
 
 export const metadata: Metadata = {
-  title: "HVAC Service Areas | All Pro Climate Controls",
-  description:
-    "Professional HVAC repair, heating, air conditioning, boiler, and heat pump services throughout Westchester County, Fairfield County, and the Bronx.",
-  alternates: {
-    canonical:
-      "https://www.allproclimatecontrolscorporation.com/locations",
-  },
+  title: "HVAC Service Areas",
+  description: "Heating, air conditioning, boiler and heat pump service areas throughout Westchester County, Fairfield County and the Bronx.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/locations" },
+  openGraph: { title: "HVAC Service Areas | All Pro Climate Controls", description: "Heating, air conditioning, boiler and heat pump service areas throughout Westchester County, Fairfield County and the Bronx.", url: "https://www.allproclimatecontrolscorporation.com/locations", type: "website" },
 };
 
 const groups = [

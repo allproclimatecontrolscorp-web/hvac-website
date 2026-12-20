@@ -1,9 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata = {
-  title: "Water Heater Services | All Pro Climate Controls",
-  description:
-    "Professional water heater installation, replacement, repair and maintenance in Westchester County, NY.",
+export const metadata: Metadata = {
+  title: "Water Heater Repair & Replacement in Westchester, NY",
+  description: "Water heater service, installation, replacement and maintenance in Westchester County, NY and surrounding service areas. Call (914) 479-4884.",
+  alternates: { canonical: "https://www.allproclimatecontrolscorporation.com/services/water-heaters" },
+  openGraph: { title: "Water Heater Repair & Replacement in Westchester, NY | All Pro Climate Controls", description: "Water heater service, installation, replacement and maintenance in Westchester County, NY and surrounding service areas. Call (914) 479-4884.", url: "https://www.allproclimatecontrolscorporation.com/services/water-heaters", type: "website" },
 };
 
 export default function WaterHeatersPage() {
